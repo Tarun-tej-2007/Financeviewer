@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'General Sans', sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+
+
+/* Glass card */
+.glass-card {
+  background: rgba(255,255,255,0.04);
+  border: 0.5px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  transition: border-color 0.2s;
+}
+.glass-card:hover {
+  border-color: rgba(255,255,255,0.18);
+}
+
+/* Form inputs */
+.form-input-dark {
+  background: rgba(255,255,255,0.07);
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 13px;
+  color: #fff;
+  font-family: 'General Sans', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+.form-input-dark:focus {
+  border-color: rgba(255,255,255,0.35);
+}
+.form-input-dark option {
+  background: #111;
+}
+.form-input-dark::placeholder {
+  color: rgba(255,255,255,0.3);
+}
+
+/* Hero gradient text */
+.hero-gradient-text {
+  background: linear-gradient(144.5deg, #fff 28%, rgba(0,0,0,0) 115%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Nav link */
+.nav-link {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.85;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.nav-link:hover { opacity: 1; }
+
+/* Badge income/expense */
+.badge-income {
+  background: rgba(74,222,128,0.12);
+  color: #4ade80;
+  border: 0.5px solid rgba(74,222,128,0.2);
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+}
+.badge-expense {
+  background: rgba(248,113,113,0.12);
+  color: #f87171;
+  border: 0.5px solid rgba(248,113,113,0.2);
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+}
